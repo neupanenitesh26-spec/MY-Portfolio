@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page | Nitesh</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #020617, #172554);
+            color: white;
+        }
+
+        .login-box {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 30px;
+            background: #0f172a;
+            border: 1px solid #38bdf8;
+            border-radius: 18px;
+            box-shadow: 0 0 25px rgba(56,189,248,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 10px;
+        }
+
+        .input-box {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: rgb(226, 219, 219);
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #38bdf8;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #38bdf8;
+            color: #020617;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: rgb(215, 213, 213);
+            transform: translateY(-3px);
+        }
+
+        #message {
+            margin-top: 15px;
+            color: #38bdf8;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 25px;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+.login-box a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>Welcome Back!</h1>
+        <p class="subtitle">Login to your account</p>
+
+        <form id="loginForm">
+            <p>
+      Don't have an account?
+    <a href="signup.html">Sign Up</a>
+</p>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" id="email"
+                placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <input type="password" id="password"
+                placeholder="Enter password" required>
+            </div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <a href="index.html" class="back">
+            ← Back to Portfolio
+        </a>
+
+    </div>
+
+    <script>
+        const form = document.getElementById("loginForm");
+
+        form.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            document.getElementById("message").textContent =
+            "Demo only! Real login is not connected.";
+        });
+    </script>
+
+</body>
+</html>
